@@ -58,8 +58,8 @@ All models were trained inside a `StandardScaler` pipeline using an 80/20 strati
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd soccer-player-image-classification
+   git clone https://github.com/elguendouz-2022/soccer-player-image-classification-
+   cd soccer-player-image-classification-
    ```
 
 2. **Install dependencies:**

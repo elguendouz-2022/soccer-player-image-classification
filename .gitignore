@@ -1,0 +1,29 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Large Data, Models & Media Files (uncomment or add extensions as needed)
+*.csv
+*.xlsx
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.mp4
+*.avi
+*.zip
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
